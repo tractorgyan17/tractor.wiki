@@ -1,0 +1,3 @@
+Swaraj 969 FE upholds Swaraj's legacy. The Swaraj 969 FE is among the best-selling Swaraj tractors. It is well-known for its distinctive design, stylish body, and long-lasting performance.
+
+The Swaraj 969 FE is a 70 HP tractor designed to deliver powerful performance on all surfaces. The Swaraj 969 FE has 12 forward and 3 reverse gears, making it easier to pull heavy loads at low speeds on the farm. It can lift up to 2500 kg, making it suitable for lifting heavy loads both on and off the pitch. It has a double clutch system, which provides precise control and maximum safety. It is an excellent choice for farming and other agricultural activities, and the [Swaraj 969 price](https://tractorgyan.com/tractor/swaraj-969-fe/980) is between Rs. 8.80 and 9.50 lakh*.
