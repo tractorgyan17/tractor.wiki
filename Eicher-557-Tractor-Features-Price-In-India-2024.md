@@ -1,0 +1,3 @@
+The Eicher 557 has a very powerful 50 horsepower engine, which adds to its features and makes it more powerful, resulting in an amazing performance. This tractor has an immersed brake system that allows it to apply sudden brakes without using shocks, preventing accidents from occurring. It has Power Steering, which improves control and comfort.
+
+ As a result, workers can work on the pitch for longer periods without being inconvenienced. The Eicher 557 fuel tank has a capacity of 45 Lit, so work can be done on the pitch without delay. [Eicher 557](https://tractorgyan.com/tractor/eicher-557/39) price in India 2024 ranges between Rs. 6.80 and 7.30 lakh*.  Eicher 557 comes with 2 Years warranty,
